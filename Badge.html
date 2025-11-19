@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo de Badges</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <style>
+        body {
+            background: #0d0d0d; /* negro mate */
+            color: #d6e6c3; /* verde musgo claro */
+        }
+
+        .navbar {
+            background: #111 !important;
+            border-bottom: 2px solid #2f4f2f;
+        }
+
+        .navbar-brand {
+            color: #9ccf99 !important;
+            font-weight: 700;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+        .navbar-brand:hover {
+            color: #b7ffb0 !important;
+            text-shadow: 0 0 8px #4caf50;
+        }
+
+        .badge-card {
+            background: #1a1a1a;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 25px rgba(0, 50, 0, 0.5);
+            border: 1px solid #2f4f2f;
+            transition: 0.3s ease-in-out;
+        }
+
+        .badge-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 35px rgba(0, 80, 0, 0.6);
+        }
+
+        .title-bar {
+            background: linear-gradient(45deg, #264d26, #3d6b3d);
+            padding: 18px;
+            color: #dfffd7;
+            text-align: center;
+            border-radius: 12px 12px 0 0;
+            font-size: 22px;
+            letter-spacing: 1px;
+            font-weight: bold;
+            text-shadow: 0 0 8px #2f4f2f;
+        }
+
+        /* Badges personalizados en colores musgo */
+        .badge-custom {
+            font-size: 1rem;
+            padding: 6px 12px;
+            border-radius: 8px;
+        }
+
+        /* Ajuste de colores para el modo oscuro */
+        .bg-primary { background-color: #4b6b3c !important; }
+        .bg-secondary { background-color: #3b3b3b !important; }
+        .bg-success { background-color: #5d8d52 !important; }
+        .bg-danger { background-color: #8d3c3c !important; }
+        .bg-warning { background-color: #b59b3a !important; }
+        .bg-info { background-color: #5a8d7a !important; }
+        .bg-dark { background-color: #000 !important; }
+        .bg-light { background-color: #cdd9c0 !important; }
+
+        h1, h2, h3, h4 {
+            color: #c7efc2;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container-fluid">
+        <a href="index.html" class="navbar-brand">Volver</a>
+    </div>
+</nav>
+
+<div class="container mt-5">
+
+    <div class="badge-card">
+
+        <h2 class="title-bar">Ejemplos de Badges en Bootstrap 5</h2>
+
+        <h4 class="mt-4">Badges básicos</h4>
+
+        <span class="badge bg-primary badge-custom">Primary</span>
+        <span class="badge bg-secondary badge-custom">Secondary</span>
+        <span class="badge bg-success badge-custom">Success</span>
+        <span class="badge bg-danger badge-custom">Danger</span>
+        <span class="badge bg-warning text-dark badge-custom">Warning</span>
+        <span class="badge bg-info text-dark badge-custom">Info</span>
+        <span class="badge bg-dark badge-custom">Dark</span>
+        <span class="badge bg-light text-dark badge-custom">Light</span>
+
+        <h4 class="mt-5">Badges dentro de botones</h4>
+
+        <button class="btn btn-primary m-1">
+            Notificaciones <span class="badge bg-light text-dark">4</span>
+        </button>
+
+        <button class="btn btn-success m-1">
+            Mensajes <span class="badge bg-dark">12</span>
+        </button>
+
+        <button class="btn btn-danger m-1">
+            Alertas <span class="badge bg-light text-dark">9</span>
+        </button>
+
+        <h4 class="mt-5">Badges en forma de píldora (pill badges)</h4>
+
+        <span class="badge rounded-pill bg-primary badge-custom">Azul</span>
+        <span class="badge rounded-pill bg-success badge-custom">Verde</span>
+        <span class="badge rounded-pill bg-info text-dark badge-custom">Celeste</span>
+        <span class="badge rounded-pill bg-warning text-dark badge-custom">Amarillo</span>
+        <span class="badge rounded-pill bg-danger badge-custom">Rojo</span>
+
+        <h4 class="mt-5">Badges en títulos</h4>
+
+        <h1>Título H1 <span class="badge bg-info text-dark">New</span></h1>
+        <h2>Título H2 <span class="badge bg-success">Hot</span></h2>
+        <h3>Título H3 <span class="badge bg-danger">Sale</span></h3>
+
+    </div>
+
+</div>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

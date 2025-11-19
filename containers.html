@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo de Containers</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <style>
+        body {
+            background: #0d0d0d; /* fondo negro mate */
+            color: #d6e6c3; /* texto verde musgo claro */
+        }
+
+        .container {
+            background: #1a1a1a; /* contenedores oscuros */
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 0 25px rgba(0, 50, 0, 0.5);
+            border: 1px solid #2f4f2f;
+            margin-top: 30px;
+        }
+
+        .container:hover {
+            box-shadow: 0 0 35px rgba(0, 80, 0, 0.7);
+        }
+
+        .navbar {
+            background: #111 !important;
+            border-bottom: 2px solid #2f4f2f;
+        }
+
+        .navbar-brand {
+            color: #9ccf99 !important;
+            font-weight: 700;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        .navbar-brand:hover {
+            color: #b7ffb0 !important;
+            text-shadow: 0 0 8px #4caf50;
+        }
+
+        h2, p, b {
+            color: #c7efc2;
+        }
+
+        .border {
+            border-color: #2f4f2f !important;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container-fluid">
+        <a href="index.html" class="navbar-brand">Volver</a>
+    </div>
+</nav>
+
+<div class="container mt-4">
+    <h2>Ejemplo de Containers en Bootstrap</h2>
+    <p>Estos son los tipos principales de containers:</p>
+
+    <div class="container border p-3 my-3">
+        <b>.container</b> — Tiene ancho fijo y centrado.
+    </div>
+
+    <div class="container-fluid border p-3 my-3">
+        <b>.container-fluid</b> — Ocupa siempre el 100% del ancho.
+    </div>
+
+    <div class="container-lg border p-3 my-3">
+        <b>.container-lg</b> — Ancho completo solo en pantallas grandes.
+    </div>
+</div>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

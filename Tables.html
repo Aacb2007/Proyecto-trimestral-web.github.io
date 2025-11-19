@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo de Tables - Dark Mode</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <style>
+        body {
+            background: #0d0d0d;
+            color: #d6e6c3;
+        }
+
+        .table-container {
+            background: #1a1a1a;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 0 25px rgba(0,50,0,0.5);
+            border: 1px solid #2f4f2f;
+            transition: 0.3s;
+            max-width: 900px;
+            margin: 30px auto;
+        }
+
+        .table-container:hover {
+            transform: scale(1.01);
+            box-shadow: 0 0 35px rgba(0,80,0,0.7);
+        }
+
+        .title-bar {
+            background: linear-gradient(45deg, #264d26, #3d6b3d);
+            color: #dfffd7;
+            padding: 18px;
+            border-radius: 12px 12px 0 0;
+            text-align: center;
+            font-weight: bold;
+            letter-spacing: 1px;
+            text-shadow: 0 0 8px #2f4f2f;
+            margin-bottom: 0;
+        }
+
+        th {
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        tbody tr:hover {
+            background-color: rgba(0, 119, 0, 0.1);
+            cursor: pointer;
+        }
+
+        table {
+            color: #d6e6c3;
+        }
+
+        .table-dark th {
+            background-color: #2f4f2f;
+            color: #dfffd7;
+        }
+
+        .badge.bg-success { background-color: #5d8d52; }
+        .badge.bg-warning { background-color: #a18f4b; color: #0d0d0d; }
+        .badge.bg-danger { background-color: #8d3c3c; }
+        .badge.bg-primary { background-color: #4b6b3c; }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-dark">
+    <div class="container-fluid">
+        <a href="index.html" class="navbar-brand">Volver</a>
+    </div>
+</nav>
+
+<div class="table-container">
+
+    <h2 class="title-bar">Ejemplos de Tablas en Bootstrap</h2>
+
+    <table class="table table-hover table-bordered table-striped mt-3">
+        <thead class="table-dark">
+            <tr>
+                <th>Nro</th>
+                <th>Asignatura</th>
+                <th>Profesor</th>
+                <th>Estado</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Programación Web</td>
+                <td>Lic. Fernando</td>
+                <td><span class="badge bg-success">Completado</span></td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Base de Datos</td>
+                <td>Ing. Ana</td>
+                <td><span class="badge bg-warning">En progreso</span></td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>Redes I</td>
+                <td>Tec. Jorge</td>
+                <td><span class="badge bg-danger">Atrasado</span></td>
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td>Matemáticas</td>
+                <td>Msc. Laura</td>
+                <td><span class="badge bg-primary">Pendiente</span></td>
+            </tr>
+        </tbody>
+    </table>
+
+</div>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

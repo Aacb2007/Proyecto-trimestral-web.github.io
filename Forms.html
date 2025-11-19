@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms - Bootstrap 5</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <style>
+        body {
+            background: #0d0d0d; /* fondo negro mate */
+            color: #d6e6c3; /* texto verde musgo claro */
+        }
+
+        .page-card {
+            background: #1a1a1a; /* contenedor oscuro */
+            padding: 25px;
+            border-radius: 12px;
+            max-width: 900px;
+            margin: 30px auto;
+            box-shadow: 0 0 25px rgba(0, 50, 0, 0.5);
+            border: 1px solid #2f4f2f;
+        }
+
+        .section-title {
+            font-weight: 700;
+            font-size: 1.4rem;
+            background: linear-gradient(45deg, #264d26, #3d6b3d);
+            color: #dfffd7;
+            padding: 12px;
+            border-radius: 10px;
+            text-align: center;
+            margin-bottom: 25px;
+            text-shadow: 0 0 8px #2f4f2f;
+        }
+
+        .navbar {
+            background: #111 !important;
+            border-bottom: 2px solid #2f4f2f;
+        }
+
+        .navbar-brand {
+            color: #9ccf99 !important;
+            font-weight: 700;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        .navbar-brand:hover {
+            color: #b7ffb0 !important;
+            text-shadow: 0 0 8px #4caf50;
+        }
+
+        .form-label {
+            color: #c7efc2;
+        }
+
+        .form-control {
+            background: #0d0d0d;
+            color: #d6e6c3;
+            border: 1px solid #2f4f2f;
+        }
+
+        .form-control:focus {
+            background: #0d0d0d;
+            color: #d6e6c3;
+            border-color: #4b6b3c;
+            box-shadow: 0 0 5px #4b6b3c;
+        }
+
+        .btn-primary {
+            background-color: #4b6b3c;
+            border-color: #4b6b3c;
+            color: #dfffd7;
+        }
+
+        .btn-primary:hover {
+            background-color: #5d8d52;
+            border-color: #5d8d52;
+        }
+
+        .btn-success {
+            background-color: #5d8d52;
+            border-color: #5d8d52;
+            color: #dfffd7;
+        }
+
+        .btn-success:hover {
+            background-color: #4b6b3c;
+            border-color: #4b6b3c;
+        }
+
+        .text-danger {
+            color: #ff6b6b !important;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-dark">
+    <div class="container-fluid">
+        <a href="index.html" class="navbar-brand">Volver</a>
+    </div>
+</nav>
+
+<div class="page-card">
+    <div class="section-title">Forms con Bootstrap</div>
+
+    <p>Ejemplos prácticos de formularios.</p>
+
+    <h5 class="mt-4">1 Formulario Básico</h5>
+    <form class="mb-4">
+        <div class="mb-3">
+            <label class="form-label">Nombre</label>
+            <input type="text" class="form-control" placeholder="Tu nombre">
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Correo</label>
+            <input type="email" class="form-control" placeholder="correo@ejemplo.com">
+        </div>
+        <button class="btn btn-primary">Enviar</button>
+    </form>
+
+    <h5 class="mt-4">2 Formulario en Dos Columnas</h5>
+    <form class="mb-4">
+        <div class="row g-3">
+            <div class="col-md-6">
+                <label class="form-label">Nombre</label>
+                <input type="text" class="form-control">
+            </div>
+            <div class="col-md-6">
+                <label class="form-label">Apellido</label>
+                <input type="text" class="form-control">
+            </div>
+            <div class="col-md-6">
+                <label class="form-label">Correo <span class="text-danger">*</span></label>
+                <input type="email" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+                <label class="form-label">Teléfono <span class="text-danger">*</span></label>
+                <input type="text" class="form-control" required>
+            </div>
+        </div>
+        <button class="btn btn-success mt-3">Guardar</button>
+    </form>
+</div>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+s

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo de Buttons</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <style>
+        body {
+            background: #0d0d0d; /* fondo negro mate */
+            color: #d6e6c3; /* texto verde musgo claro */
+        }
+
+        .container {
+            background: #1a1a1a; /* contenedores oscuros */
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 0 25px rgba(0, 50, 0, 0.5);
+            border: 1px solid #2f4f2f;
+            margin-top: 30px;
+        }
+
+        .navbar {
+            background: #111 !important;
+            border-bottom: 2px solid #2f4f2f;
+        }
+
+        .navbar-brand {
+            color: #9ccf99 !important;
+            font-weight: 700;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+        .navbar-brand:hover {
+            color: #b7ffb0 !important;
+            text-shadow: 0 0 8px #4caf50;
+        }
+
+        .title-bar {
+            background: linear-gradient(45deg, #264d26, #3d6b3d);
+            padding: 18px;
+            color: #dfffd7;
+            text-align: center;
+            border-radius: 12px 12px 0 0;
+            font-size: 22px;
+            letter-spacing: 1px;
+            font-weight: bold;
+            text-shadow: 0 0 8px #2f4f2f;
+        }
+
+        .btn-custom {
+            transition: 0.3s;
+        }
+
+        .btn-custom:hover {
+            transform: scale(1.1);
+            box-shadow: 0px 5px 15px rgba(0, 80, 0, 0.5);
+        }
+  
+    </style>
+</head>
+
+<body>
+
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container-fluid">
+        <a href="index.html" class="navbar-brand">Volver</a>
+    </div>
+</nav>
+
+<div class="container">
+
+    <h2 class="title-bar">Ejemplos de Buttons en Bootstrap 5</h2>
+
+    <h4 class="mt-4">Botones básicos</h4>
+
+    <button class="btn btn-primary btn-custom">Primary</button>
+    <button class="btn btn-secondary btn-custom">Secondary</button>
+    <button class="btn btn-success btn-custom">Success</button>
+    <button class="btn btn-danger btn-custom">Danger</button>
+    <button class="btn btn-warning btn-custom text-dark">Warning</button>
+    <button class="btn btn-info btn-custom">Info</button>
+    <button class="btn btn-dark btn-custom">Dark</button>
+    <button class="btn btn-light btn-custom border">Light</button>
+
+    <h4 class="mt-5">Botones outline</h4>
+
+    <button class="btn btn-outline-primary btn-custom">Primary</button>
+    <button class="btn btn-outline-success btn-custom">Success</button>
+    <button class="btn btn-outline-danger btn-custom">Danger</button>
+    <button class="btn btn-outline-warning btn-custom">Warning</button>
+    <button class="btn btn-outline-dark btn-custom">Dark</button>
+
+    <h4 class="mt-5">Tamaños</h4>
+
+    <button class="btn btn-primary btn-lg btn-custom">Grande</button>
+    <button class="btn btn-primary btn-custom">Normal</button>
+    <button class="btn btn-primary btn-sm btn-custom">Pequeño</button>
+
+</div>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

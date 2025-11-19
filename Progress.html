@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo de Progress - Dark Mode</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <style>
+        body {
+            background: #0d0d0d;
+            color: #d6e6c3;
+        }
+
+        .progress-card {
+            background: #1a1a1a;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 25px rgba(0,50,0,0.5);
+            border: 1px solid #2f4f2f;
+            transition: 0.3s;
+            max-width: 900px;
+            margin: 30px auto;
+        }
+
+        .progress-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 35px rgba(0,80,0,0.7);
+        }
+
+        .title-bar {
+            background: linear-gradient(45deg, #264d26, #3d6b3d);
+            padding: 18px;
+            color: #dfffd7;
+            text-align: center;
+            border-radius: 12px 12px 0 0;
+            font-size: 22px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            text-shadow: 0 0 8px #2f4f2f;
+        }
+
+        .progress {
+            height: 25px;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .progress-bar {
+            font-weight: bold;
+        }
+
+        .navbar {
+            background: #111 !important;
+            border-bottom: 2px solid #2f4f2f;
+        }
+
+        .navbar-brand {
+            color: #9ccf99 !important;
+            font-weight: 700;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        .navbar-brand:hover {
+            color: #b7ffb0 !important;
+            text-shadow: 0 0 8px #4caf50;
+        }
+
+        
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark">
+    <div class="container-fluid">
+        <a href="index.html" class="navbar-brand">Volver</a>
+    </div>
+</nav>
+
+<div class="progress-card">
+
+    <h2 class="title-bar">Ejemplos de Barras de Progreso</h2>
+
+    <h4 class="mt-4">Barra básica</h4>
+    <div class="progress mb-3">
+        <div class="progress-bar bg-primary" style="width: 40%;">40%</div>
+    </div>
+
+    <h4 class="mt-4">Colores</h4>
+
+    <div class="progress mb-2">
+        <div class="progress-bar bg-success" style="width: 60%;">60%</div>
+    </div>
+
+    <div class="progress mb-2">
+        <div class="progress-bar bg-info" style="width: 50%;">50%</div>
+    </div>
+
+    <div class="progress mb-2">
+        <div class="progress-bar bg-warning text-dark" style="width: 70%;">70%</div>
+    </div>
+
+    <div class="progress mb-2">
+        <div class="progress-bar bg-danger" style="width: 80%;">80%</div>
+    </div>
+
+    <h4 class="mt-4">Barras múltiples</h4>
+
+    <div class="progress mb-3">
+        <div class="progress-bar bg-primary" style="width: 35%;">35%</div>
+        <div class="progress-bar bg-success" style="width: 25%;">25%</div>
+        <div class="progress-bar bg-danger" style="width: 15%;">15%</div>
+    </div>
+
+    <h4 class="mt-4">Barra animada</h4>
+
+    <div class="progress mb-3">
+        <div class="progress-bar progress-bar-striped progress-bar-animated bg-info" style="width: 70%;">70%</div>
+    </div>
+
+    <h4 class="mt-4">Striped</h4>
+
+    <div class="progress mb-3">
+        <div class="progress-bar progress-bar-striped bg-warning text-dark" style="width: 50%;">50%</div>
+    </div>
+
+</div>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo de Imágenes</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <style>
+        body {
+            background: #0d0d0d; /* fondo negro mate */
+            color: #d6e6c3; /* texto verde musgo claro */
+        }
+
+        .img-card {
+            background: #1a1a1a; /* contenedor oscuro */
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 0 25px rgba(0, 50, 0, 0.5);
+            transition: 0.3s;
+        }
+
+        .img-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 35px rgba(0, 80, 0, 0.7);
+        }
+
+        .title-bar {
+            background: linear-gradient(45deg, #264d26, #3d6b3d);
+            padding: 18px;
+            color: #dfffd7;
+            text-align: center;
+            border-radius: 12px 12px 0 0;
+            font-weight: bold;
+            letter-spacing: 1px;
+            text-shadow: 0 0 8px #2f4f2f;
+        }
+
+        h4 {
+            color: #c7efc2;
+            margin-top: 1.5rem;
+        }
+
+        .small {
+            color: #a0c49d !important;
+        }
+
+        .navbar {
+            background: #111 !important;
+            border-bottom: 2px solid #2f4f2f;
+        }
+
+        .navbar-brand {
+            color: #9ccf99 !important;
+            font-weight: 700;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        .navbar-brand:hover {
+            color: #b7ffb0 !important;
+            text-shadow: 0 0 8px #4caf50;
+        }
+    </style>
+</head>
+
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container-fluid">
+        <a href="index.html" class="navbar-brand">Volver</a>
+    </div>
+</nav>
+
+<div class="container mt-5">
+
+    <div class="img-card">
+
+        <h2 class="title-bar">Ejemplos de Imágenes en Bootstrap</h2>
+
+        <h4 class="mt-4">Imagen normal</h4>
+        <img src="img/4.jpeg" class="img-fluid" alt="Ejemplo 1">
+       
+
+        <h4 class="mt-4">Imagen redondeada</h4>
+        <img src="img/2.jpeg" class="rounded img-fluid" alt="Imagen redondeada">
+
+        <h4 class="mt-4">Imagen circular</h4>
+        <img src="img/3.jpeg" class="rounded-circle img-fluid" alt="Imagen circular">
+
+    </div>
+</div>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

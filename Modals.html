@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modals - Bootstrap 5</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <style>
+        body {
+            background: #0d0d0d; /* fondo negro mate */
+            color: #d6e6c3; /* texto verde musgo claro */
+        }
+
+        .page-card {
+            background: #1a1a1a;
+            padding: 25px;
+            border-radius: 12px;
+            max-width: 900px;
+            margin: 30px auto;
+            box-shadow: 0 0 25px rgba(0,50,0,0.5);
+            border: 1px solid #2f4f2f;
+        }
+
+        .section-title {
+            font-weight: 700;
+            font-size: 1.4rem;
+            background: linear-gradient(45deg, #264d26, #3d6b3d);
+            color: #dfffd7;
+            padding: 12px;
+            border-radius: 10px;
+            text-align: center;
+            margin-bottom: 25px;
+            text-shadow: 0 0 8px #2f4f2f;
+        }
+
+        .navbar {
+            background: #111 !important;
+            border-bottom: 2px solid #2f4f2f;
+        }
+
+        .navbar-brand {
+            color: #9ccf99 !important;
+            font-weight: 700;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        .navbar-brand:hover {
+            color: #b7ffb0 !important;
+            text-shadow: 0 0 8px #4caf50;
+        }
+
+        .btn-custom {
+            transition: 0.3s, box-shadow 0.3s;
+        }
+
+        .btn-custom:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0,150,0,0.6);
+        }
+
+        /* Colores botones */
+        .btn-primary { background-color: #4b6b3c; border-color: #4b6b3c; }
+        .btn-success { background-color: #5d8d52; border-color: #5d8d52; }
+
+        .modal-content {
+            background: #1a1a1a;
+            color: #d6e6c3;
+        }
+
+        .form-control {
+            background: #0d0d0d;
+            color: #d6e6c3;
+            border: 1px solid #2f4f2f;
+        }
+
+        .form-control:focus {
+            background: #0d0d0d;
+            color: #d6e6c3;
+            border-color: #4b6b3c;
+            box-shadow: 0 0 5px rgba(75,107,60,0.5);
+        }
+
+        .invalid-feedback {
+            color: #ff6b6b;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark">
+    <div class="container-fluid">
+        <a href="index.html" class="navbar-brand">Volver</a>
+    </div>
+</nav>
+
+<div class="page-card">
+
+    <div class="section-title">Modals con Bootstrap 5</div>
+
+    <h5 class="mt-4">1 Modal Básico</h5>
+    <button class="btn btn-primary btn-custom" data-bs-toggle="modal" data-bs-target="#modalBasico">
+        Abrir Modal Básico
+    </button>
+
+    <div class="modal fade" id="modalBasico" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Modal Básico</h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    Este es un modal básico de ejemplo usando Bootstrap 5.
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-success btn-custom" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <h5 class="mt-4">2 Modal con Formulario Obligatorio</h5>
+    <button class="btn btn-success btn-custom" data-bs-toggle="modal" data-bs-target="#modalForm">
+        Abrir Modal con Formulario
+    </button>
+
+    <div class="modal fade" id="modalForm" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Formulario de Registro</h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    <form class="needs-validation" novalidate>
+                        <div class="mb-3">
+                            <label class="form-label">Nombre</label>
+                            <input type="text" class="form-control" placeholder="Tu nombre" required>
+                            <div class="invalid-feedback">El nombre es obligatorio.</div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Correo</label>
+                            <input type="email" class="form-control" placeholder="correo@ejemplo.com" required>
+                            <div class="invalid-feedback">El correo es obligatorio.</div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Contraseña</label>
+                            <input type="password" class="form-control" placeholder="*******" required>
+                            <div class="invalid-feedback">La contraseña es obligatoria.</div>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="modal-footer">
+                    <button class="btn btn-primary btn-custom" id="submitBtn">Registrar</button>
+                    <button class="btn btn-secondary btn-custom" data-bs-dismiss="modal">Cancelar</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script>
+    (function () {
+        'use strict'
+        const form = document.querySelector('#modalForm form');
+        const submitBtn = document.getElementById('submitBtn');
+
+        submitBtn.addEventListener('click', function () {
+            if (!form.checkValidity()) {
+                form.classList.add('was-validated');
+            } else {
+                alert("Formulario enviado correctamente!");
+                
+            }
+        });
+    })();
+</script>
+
+</body>
+</html>

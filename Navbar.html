@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar con Bootstrap 5</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <style>
+        body {
+            background: #0d0d0d; /* fondo negro mate */
+            color: #d6e6c3; /* texto verde musgo claro */
+        }
+
+        .page-card {
+            background: #1a1a1a; /* contenedor oscuro */
+            padding: 25px;
+            border-radius: 12px;
+            max-width: 900px;
+            margin: 30px auto;
+            box-shadow: 0 0 25px rgba(0,50,0,0.5);
+            border: 1px solid #2f4f2f;
+        }
+
+        .section-title {
+            font-weight: 700;
+            font-size: 1.4rem;
+            background: linear-gradient(45deg, #264d26, #3d6b3d);
+            color: #dfffd7;
+            padding: 12px;
+            border-radius: 10px;
+            text-align: center;
+            margin-bottom: 25px;
+            text-shadow: 0 0 8px #2f4f2f;
+        }
+
+        .example-nav {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 0 20px rgba(0,50,0,0.5);
+        }
+
+        .nav-link {
+            transition: 0.3s;
+        }
+
+        .nav-link:hover {
+            color: #b7ffb0 !important;
+            text-shadow: 0 0 5px #4caf50;
+        }
+
+        .nav-link small {
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark" style="background:#111; border-bottom:2px solid #2f4f2f;">
+    <div class="container-fluid">
+        <a href="index.html" class="navbar-brand">Volver</a>
+    </div>
+</nav>
+
+<div class="page-card">
+
+    <div class="section-title">Navbar con Bootstrap 5</div>
+
+    <nav class="navbar navbar-dark example-nav mt-3" style="background:#111;">
+        <div class="container-fluid d-flex justify-content-around">
+
+            <a class="nav-link text-white text-center" href="#">
+                <span class="d-block fw-bold">Inicio</span>
+                <small>Principal</small>
+            </a>
+
+            <a class="nav-link text-white text-center" href="#">
+                <span class="d-block fw-bold">Lenguajes</span>
+                <small>Python, C++, JS</small>
+            </a>
+
+            <a class="nav-link text-white text-center" href="#">
+                <span class="d-block fw-bold">Frameworks</span>
+                <small>React, Laravel</small>
+            </a>
+
+            <a class="nav-link text-white text-center" href="#">
+                <span class="d-block fw-bold">Herramientas</span>
+                <small>Git, Docker</small>
+            </a>
+
+            <a class="nav-link text-white text-center" href="#">
+                <span class="d-block fw-bold">Contacto</span>
+                <small>Soporte</small>
+            </a>
+
+        </div>
+    </nav>
+
+</div>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
